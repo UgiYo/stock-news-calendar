@@ -3,15 +3,26 @@
   "title": "兆華與股惑仔",
   "spotify": "https://open.spotify.com/show/6cMUsVRnTCrCqo4rs8LBjQ",
   "feed": "https://feeds.soundon.fm/podcasts/91be014b-9f55-4bf3-a910-b232eda82d11.xml",
-  "updated_at": "2026-12-07T23:28:27.265825+00:00",
+  "updated_at": "2026-12-08T21:39:36.240334+00:00",
   "episodes": [
+    {
+      "id": "cefe79c7-2932-40c5-8238-6d5aeeddb2f7",
+      "title": "EP1240｜利空不斷測試，量縮等輝達、聯準會結果！雲端新創資本支出恐砍40%，但企業沒有下修獲利，平衡點即將出現？ft.AI達人 蔡明翰",
+      "published_at": "2026-12-08T08:19:02+00:00",
+      "date": "2026-12-08",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/cefe79c7-2932-40c5-8238-6d5aeeddb2f7",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/cefe79c7-2932-40c5-8238-6d5aeeddb2f7/rssFileVip.mp3?timestamp=1796721858853",
+      "description": "利空不斷測試，量縮等輝達、聯準會結果！雲端新創資本支出恐砍40%，但企業沒有下修獲利，平衡點即將出現？ \n \n \n \n \n節目內容純屬主持人與來賓個人經驗分享，非個股推薦。投資人須自行謹慎判斷，評估擔負風險 \n--\nHosting provided by  SoundOn",
+      "duration": "2847",
+      "transcript_url": ""
+    },
     {
       "id": "a2597336-869e-438f-8329-2f1aa32595ef",
       "title": "EP1239｜輝達財報不確定，訂單真延遲？國安加碼沒過關，台股難敵情緒亞洲最慘，失守年線！大跌大漲盤的操作節奏？ft.題材獵人 林漢偉",
       "published_at": "2026-12-07T08:09:17+00:00",
       "date": "2026-12-07",
       "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/a2597336-869e-438f-8329-2f1aa32595ef",
-      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/a2597336-869e-438f-8329-2f1aa32595ef/rssFileVip.mp3?timestamp=1796631728955",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/a2597336-869e-438f-8329-2f1aa32595ef/rssFileVip.mp3?timestamp=1796712183562",
       "description": "輝達財報不確定，訂單真延遲？國安加碼沒過關，台股難敵情緒亞洲最慘，失守年線！大跌大漲盤的操作節奏？ \n \n \n \n節目內容純屬主持人與來賓個人經驗分享，非個股推薦。投資人須自行謹慎判斷，評估擔負風險 \n--\nHosting provided by  SoundOn",
       "duration": "2574",
       "transcript_url": ""
