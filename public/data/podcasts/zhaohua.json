@@ -3,15 +3,26 @@
   "title": "兆華與股惑仔",
   "spotify": "https://open.spotify.com/show/6cMUsVRnTCrCqo4rs8LBjQ",
   "feed": "https://feeds.soundon.fm/podcasts/91be014b-9f55-4bf3-a910-b232eda82d11.xml",
-  "updated_at": "2026-12-08T21:39:36.240334+00:00",
+  "updated_at": "2026-12-10T00:29:07.497225+00:00",
   "episodes": [
+    {
+      "id": "868f334f-ee74-40d1-b8e8-2bb69ffa7667",
+      "title": "EP1241｜接近窒息量，用最悲觀的評估法，就不那麼悲觀了？再平衡的等待期，培養興趣、小額捐款也是一種投資！ft.型男股神 陳威良",
+      "published_at": "2026-12-09T08:19:50+00:00",
+      "date": "2026-12-09",
+      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/868f334f-ee74-40d1-b8e8-2bb69ffa7667",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/868f334f-ee74-40d1-b8e8-2bb69ffa7667/rssFileVip.mp3?timestamp=1796819807328",
+      "description": "接近窒息量，用最悲觀的評估法，就不那麼悲觀了？再平衡的等待期，培養興趣、小額捐款也是一種投資！ \n \n \n \n \n \n節目內容純屬主持人與來賓個人經驗分享，非個股推薦。投資人須自行謹慎判斷，評估擔負風險 \n--\nHosting provided by  SoundOn",
+      "duration": "2642",
+      "transcript_url": ""
+    },
     {
       "id": "cefe79c7-2932-40c5-8238-6d5aeeddb2f7",
       "title": "EP1240｜利空不斷測試，量縮等輝達、聯準會結果！雲端新創資本支出恐砍40%，但企業沒有下修獲利，平衡點即將出現？ft.AI達人 蔡明翰",
       "published_at": "2026-12-08T08:19:02+00:00",
       "date": "2026-12-08",
       "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/cefe79c7-2932-40c5-8238-6d5aeeddb2f7",
-      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/cefe79c7-2932-40c5-8238-6d5aeeddb2f7/rssFileVip.mp3?timestamp=1796721858853",
+      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/cefe79c7-2932-40c5-8238-6d5aeeddb2f7/rssFileVip.mp3?timestamp=1796811491980",
       "description": "利空不斷測試，量縮等輝達、聯準會結果！雲端新創資本支出恐砍40%，但企業沒有下修獲利，平衡點即將出現？ \n \n \n \n \n節目內容純屬主持人與來賓個人經驗分享，非個股推薦。投資人須自行謹慎判斷，評估擔負風險 \n--\nHosting provided by  SoundOn",
       "duration": "2847",
       "transcript_url": ""
@@ -740,17 +751,6 @@
       "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/fbff7eb8-704e-466e-af65-02d8ab666c61/rssFileVip.mp3?timestamp=1788288935417",
       "description": "聯發科和輝達結盟，台灣AI晶片10年大夢！大立光和聯亞，CPO純度不同？欣興沒跌停的看法，PCB照走業績之路！ \n \n \n \n \n節目內容純屬主持人與來賓個人經驗分享，非個股推薦。投資人須自行謹慎判斷，評估擔負風險 \n--\nHosting provided by  SoundOn",
       "duration": "3852",
-      "transcript_url": ""
-    },
-    {
-      "id": "dbb62609-b8ec-4995-85a8-41c643834ec6",
-      "title": "EP1173｜華許說完讓升息機率大增，9月魔咒能破嗎？MSCI拉尾，Q4還有做夢行情！欣興賣不掉怎辦，盤點各利空該有的跌幅？ft.題材獵人 林漢偉",
-      "published_at": "2026-08-31T08:26:19+00:00",
-      "date": "2026-08-31",
-      "url": "https://player.soundon.fm/p/91be014b-9f55-4bf3-a910-b232eda82d11/episodes/dbb62609-b8ec-4995-85a8-41c643834ec6",
-      "audio_url": "https://rss.soundon.fm/rssf/91be014b-9f55-4bf3-a910-b232eda82d11/feedurl/dbb62609-b8ec-4995-85a8-41c643834ec6/rssFileVip.mp3?timestamp=1788202488111",
-      "description": "華許說完讓升息機率大增，9月魔咒能破嗎？MSCI拉尾，Q4還有做夢行情！欣興賣不掉怎辦，盤點各利空該有的跌幅？ \n \n \n \n節目內容純屬主持人與來賓個人經驗分享，非個股推薦。投資人須自行謹慎判斷，評估擔負風險 \n--\nHosting provided by  SoundOn",
-      "duration": "2954",
       "transcript_url": ""
     }
   ]
